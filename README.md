@@ -1,4 +1,4 @@
-# 👋 Привет! Я Самохвалова Анастасия С.
+# 👋 Здравствуйте! Я Самохвалова Анастасия С.
 ## 📬 Контакты
 - Email: [nastena-samokhvalova@mail.ru]
 - Telegram: [@WanChunMeiMei]
