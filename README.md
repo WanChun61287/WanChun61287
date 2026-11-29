@@ -11,14 +11,12 @@
 
 | Категория | Технологии |
 |-----------|------------|
-| **Backend** | Python, , , C, C++ |
-| **Frontend** | , ,  |
-| **Data & Math** | MATLAB, NumPy, , QGIS |
+| **Backend** | Python |
+| **Frontend** |  |
+| **Data & Math** | MATLAB, NumPy, QGIS |
 | **Tools** | Git, SQL, NanoCAD, Engee |
 
 ## 📚 Сейчас изучаю
-- 🟢 
-- 🟢  / 
 - 🟢 Деплой проектов (Vercel, Render)
 
 ## 📊 Статистика
